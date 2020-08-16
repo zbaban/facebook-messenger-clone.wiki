@@ -3,7 +3,9 @@
 ## Project highlights
 This is a simple Facebook Messenger replica. The user will be asked to enter his name ( if not will see shown as Unknown User ) and will be able to chat with different users in the room.  
 
- 
+ ## Live Demo
+https://facebook-messenger-clone-67aef.web.app/
+
 ![Facebook Messenger Clone](https://github.com/zbaban/facebook-messenger-clone/blob/master/Snip.png)
 
 ## How to run the project
